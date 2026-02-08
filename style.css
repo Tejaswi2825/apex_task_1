@@ -1,0 +1,35 @@
+body {
+     font-family: Arial;
+      background-color: #fce4ec;
+       text-align: center;
+       margin: 50px;
+       
+    }
+
+h1 {
+    color: #c2185b;
+    font-size: 36px;
+    font-family: 'Georgia', serif;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+img {
+    border-radius: 10px;
+    
+
+
+}
+button {
+    padding: 10px;
+    background-color: #c2185b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+footer {
+    margin-top: 40px;
+    font-size: 14px;
+}
